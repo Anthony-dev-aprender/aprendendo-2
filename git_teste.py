@@ -28,7 +28,9 @@ print(f"O tempo de viagem em horas será de {TempoDaViagemHr} horas ")
 print(f"E o tempo da viagem em dias será de {TempoDaViagemDias} Dias ")
 print("Boa sorte em sua missão astronauta!")
 
-
+"""
+ababa boboni babanino
+"""
 
 
 
