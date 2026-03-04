@@ -5,6 +5,7 @@ Simulador simples
 
 """
 
+#oloco meuuuuuu
 
 Name = input("Digite seu nome completo:  ")
 
