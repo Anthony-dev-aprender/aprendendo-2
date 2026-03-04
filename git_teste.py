@@ -16,9 +16,9 @@ TempoDaViagemHr = distancia / Velocidade
 
 TempoDaViagemDias = TempoDaViagemHr / 24
 
-TempoDaViagemHr = round(TempoDaViagemHr, 3)
+TempoDaViagemHr = round(TempoDaViagemHr, 5)
 
-TempoDaViagemDias = round(TempoDaViagemDias, 3),
+TempoDaViagemDias = round(TempoDaViagemDias, 9),
 
 print(f"\nSaudações astronauta {nome} bem vindo a simulação")
 print(f"A viagem tera uma distância de {distancia} ")
