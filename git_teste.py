@@ -6,7 +6,7 @@ Simulador simples
 """
 
 
-nome = input("Digite seu nome completo:  ")
+Name = input("Digite seu nome completo:  ")
 
 distancia = float(input("Distancia em km da viagem(padrão 384400):  "))
 
@@ -20,7 +20,7 @@ TempoDaViagemHr = round(TempoDaViagemHr, 5)
 
 TempoDaViagemDias = round(TempoDaViagemDias, 9),
 
-print(f"\nSaudações astronauta {nome} bem vindo a simulação")
+print(f"\nSaudações astronauta {Name} bem vindo a simulação")
 print(f"A viagem tera uma distância de {distancia} ")
 print(f"A velocidade média da viagem será de {Velocidade}km/h ")
 print(f"O tempo de viagem em horas será de {TempoDaViagemHr} horas ")
